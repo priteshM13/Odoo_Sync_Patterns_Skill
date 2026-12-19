@@ -44,7 +44,8 @@ Update later with `npx skills update`.
 ### By cloning
 
 ```bash
-git clone https://github.com/priteshM13/Odoo_Sync_Patterns_Skill ~/.claude/skills/odoo-sync-patterns
+git clone https://github.com/priteshM13/Odoo_Sync_Patterns_Skill
+cp -r Odoo_Sync_Patterns_Skill/skills/odoo-sync-patterns ~/.claude/skills/
 ```
 
 ## Use it
@@ -61,11 +62,11 @@ You get findings ordered by risk. Each one names the pattern and the smallest fi
 
 | Path | What it holds |
 |---|---|
-| `SKILL.md` | The skill: the patterns in short, and the workflow |
-| `references/patterns.md` | Each pattern in full: problem, rule, example |
-| `references/checklist.md` | A design-review checklist |
-| `references/odoo-api-basics.md` | Authenticate, `execute_kw`, `search_read`, domains, API keys |
-| `examples/` | Short pseudo-code: stock delta merge, run lease, conflict flagging |
+| `skills/odoo-sync-patterns/SKILL.md` | The skill: the patterns in short, and the workflow |
+| `skills/odoo-sync-patterns/references/patterns.md` | Each pattern in full: problem, rule, example |
+| `skills/odoo-sync-patterns/references/checklist.md` | A design-review checklist |
+| `skills/odoo-sync-patterns/references/odoo-api-basics.md` | Authenticate, `execute_kw`, `search_read`, domains, API keys |
+| `skills/odoo-sync-patterns/examples/` | Short pseudo-code: stock delta merge, run lease, conflict flagging |
 
 ## Licence
 
