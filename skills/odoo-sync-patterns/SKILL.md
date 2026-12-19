@@ -1,6 +1,7 @@
 ---
 name: odoo-sync-patterns
 description: "Use when you design, build or review an external app (a web shop, a customer portal, a dashboard) that reads data from Odoo through its external API (JSON-RPC, XML-RPC or JSON-2) and keeps a local copy of it. Covers who owns each field, read-only defaults and dry runs, merging stock instead of copying it, one run at a time, resuming after a crash, binding to one Odoo database, matching records and identity conflicts, price-drop approval, archived records, paging, retries and testing on a copy. Not for writing Odoo modules or for Odoo's own UI."
+license: MIT
 metadata:
   version: 0.1.0
 ---
