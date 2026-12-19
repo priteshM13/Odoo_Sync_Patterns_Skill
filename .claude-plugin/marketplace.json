@@ -1,0 +1,11 @@
+{
+  "name": "odoo-sync-patterns-skill",
+  "description": "The odoo-sync-patterns skill as a Claude Code plugin",
+  "owner": { "name": "priteshM13" },
+  "plugins": [
+    {
+      "name": "odoo-sync-patterns",
+      "source": "./"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "odoo-sync-patterns",
+  "description": "Design a safe sync between an external app and Odoo's external API",
+  "version": "0.1.0",
+  "author": { "name": "priteshM13" },
+  "repository": "https://github.com/priteshM13/Odoo_Sync_Patterns_Skill",
+  "license": "MIT"
+}
